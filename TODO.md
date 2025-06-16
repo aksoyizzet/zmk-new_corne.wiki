@@ -1,0 +1,41 @@
+- Fix
+  - [ ] Scroll by sensor
+  - [ ] Space delay?
+  - [ ] consumer keys not working on android: when CONFIG_ZMK_HID_CONSUMER_REPORT_USAGES_BASIC is uncommented, works on android but not on windows.
+  - [x] back slash
+  - [x] remove ctrlW
+  - [x] add at 
+  - [x] double click speed
+  - [x] asterisk in internal column
+  - [ ] mod keys can remain pressed a bit longer? after releasing
+  - [ ] parametrize for td?
+- [ ] symbols
+- behavior
+  - tapdance
+    - [ ] symbols
+    - [ ] accented Turkish, italian, french, spanish letters (another layer for tr)
+  - [x] home modes over arrow keys
+  - [x] arrow keys to keep pressed
+  - [x] td_mo for to tab, space, enter and backspace 
+  - [x] sure way to enter to nav layer
+- shortcuts
+  - [ ] ctrl home 
+  - [?] alt left arrow. seems doable from nav
+- macro (or combo)
+  -  [?] shortcut combos for ctrlACVFX. seems doable from nav
+  -  [x] combo or shortcut for ctrlW
+  -  [x] enter, del, backspace on left side on nav layer
+  - strings
+    - [ ] mail etc commonly used shit
+    - [ ] symbols
+      - [ ] ", " 
+      - [ ] ". " 
+  - [ ] media
+    - [ ] mic
+- led indicators
+  - [ ] layer
+  - [ ] bluetooth connection
+  - [ ] capslock
+
+- [ ] display
+- [ ] later, russian layer
